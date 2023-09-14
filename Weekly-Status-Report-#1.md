@@ -17,5 +17,5 @@
 4. finalize website logo
 
 ## Questions:
-5. How can I add to the Kanban board?
-6. What is bootstrap?
+1. How can I add to the Kanban board?
+2. What is bootstrap?
